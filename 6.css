@@ -1,0 +1,371 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap");
+:root {
+  --purple500: #281154;
+  --purple300: #270082;
+  --purple600: #1b0058;
+  --red600: #dc0000;
+  --body: #f9f6ff;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  line-height: 1.4;
+  scroll-behavior: smooth;
+}
+ul {
+  list-style: none;
+}
+a {
+  color: white;
+  text-decoration: none;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+header {
+  background-color: var(--purple300);
+  padding: 20px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0.5);
+}
+section {
+  scroll-margin: 65px;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  color: white;
+  align-items: center;
+}
+.logo {
+  font-size: 32px;
+  font-weight: 600;
+}
+nav ul {
+  display: flex;
+  gap: 20px;
+}
+nav ul li {
+  border-bottom: 2px solid transparent;
+  transition: 0.2s ease-in;
+}
+nav ul li:hover {
+  border-bottom: 2px solid white;
+  transition: 0.2s ease-in;
+}
+.hero-section {
+  background-image: url(img/1.png);
+
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 115vh;
+  display: grid;
+  color: white;
+  place-items: center;
+  text-align: center;
+  background-position: center;
+  min-width: fit-content;
+}
+.hero-section .container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.hero-section h1 {
+  font-size: 80px;
+}
+.hero-section h3 {
+  font-size: 30px;
+}
+.hero-section p {
+  font-size: 20px;
+}
+.music-section {
+  background-color: var(--purple500);
+  display: grid;
+  color: white;
+  place-items: center;
+  text-align: center;
+}
+.music-section .container {
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  justify-content: center;
+  align-items: center;
+  font-weight: 500;
+}
+button {
+  padding: 15px;
+  background-color: var(--purple600);
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  transition: 0.2s ease-in-out;
+}
+.button1 {
+  background-color: orangered;
+  border: none;
+  border-radius: 10px;
+}
+button:hover {
+  opacity: 0.8;
+  transition: 0.2s ease-in-out;
+  background-color: #270082;
+}
+.ipad-phone {
+  position: relative;
+  top: 400px;
+  margin-top: -400px;
+  max-width: 100%;
+}
+.about-music {
+  padding-top: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 50px;
+  margin-bottom: 50px;
+}
+.about-music p {
+  font-size: 20px;
+  line-height: 35px;
+}
+
+#video {
+  max-width: 100%;
+  height: auto;
+}
+.video-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+.video-section .container {
+  position: absolute;
+  background-position: center;
+  background-size: cover;
+  font-size: 20px;
+  margin-bottom: 100px;
+  box-shadow: 0 0 20px #1b0058;
+  border-radius: 10px;
+}
+.video-section h3 {
+  text-shadow: 0 0 10px #ff0000;
+  margin-bottom: 30px;
+}
+.border {
+  border: 0.2px solid grey;
+}
+.video-section p {
+  text-shadow: 0 0 10px #ff0000;
+  font-size: 15px;
+}
+.gift-section {
+  margin-top: 70px;
+  display: flex;
+  gap: 70px;
+  margin-bottom: 50px;
+}
+.text {
+  display: flex;
+  flex-direction: column;
+  text-align: start;
+  gap: 20px;
+}
+.roy {
+  width: 200rem;
+  max-height: 200rem;
+  background-position: center;
+  background-size: cover;
+  -o-background-size: cover;
+}
+.info {
+  display: flex;
+  justify-content: space-around;
+  background-color: #1b0058;
+  color: rgb(251, 251, 251);
+  padding-bottom: 10px;
+}
+.info h1 {
+  font-size: 20px;
+  padding: 30px 0 5px 0;
+}
+.info ul {
+  font-size: 15px;
+}
+hr {
+  width: 250px;
+  margin-bottom: 20px;
+}
+.last {
+  background-color: #270082;
+  color: white;
+  display: flex;
+  font-size: 10px;
+  padding: 20px;
+
+  justify-content: center;
+}
+
+@media (max-width: 900px) {
+  header {
+    font-size: 12.5px;
+    .logo {
+      font-size: 30px;
+    }
+    padding: 0px 10px;
+  }
+  .hero-section {
+    min-height: 600px;
+  }
+  .hero-section .container {
+    display: flex;
+    gap: 15px;
+  }
+  .hero-section h1 {
+    font-size: 40px;
+  }
+  .hero-section h3 {
+    font-size: 15px;
+  }
+  .hero-section p {
+    font-size: 12px;
+  }
+  .music-section {
+    font-size: 15px;
+    padding-bottom: -40px;
+    min-height: 500px;
+  }
+  .music-section .container {
+    margin-top: -50px;
+  }
+  .ipad-phone img {
+    max-width: 100%;
+    height: auto;
+  }
+  .about-music {
+    margin-top: -80px;
+    h2 {
+      font-size: 20px;
+    }
+    p {
+      font-size: 15px;
+      line-height: 25px;
+    }
+  }
+  button,
+  .button1 {
+    font-size: 12px;
+    padding: 10px;
+  }
+  .mac img {
+    max-width: 100%;
+    height: auto;
+  }
+  .gift-section {
+    margin-top: 70px;
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+    margin-bottom: 50px;
+  }
+  .gift-section img {
+    max-width: 100%;
+    height: auto;
+  }
+  .video-section {
+    position: relative;
+    overflow: hidden;
+    padding-top: 60px;
+    padding-bottom: 25px; /* 16:9 aspect ratio (9 / 16 * 100) */
+    max-width: 100%;
+    max-height: 650px;
+  }
+  .video-section .container {
+    font-size: 10px;
+    padding: -4px;
+    margin: 20px;
+    h3 {
+      font-size: 15px;
+    }
+    p {
+      font-size: 10px;
+    }
+  }
+  .roy {
+    width: 400px;
+    max-height: auto;
+    align-self: center;
+  }
+  .text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 10px;
+  }
+  .info {
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;
+    padding: 5px 10px;
+  }
+  .info h1 {
+    font-size: 10px;
+    padding: 10px 0 5px 0;
+  }
+
+  .info ul {
+    font-size: 12px;
+  }
+  hr {
+    width: auto;
+    margin-bottom: 10px;
+  }
+  .last {
+    padding: 5px;
+  }
+}
+
+/* update */
+input {
+  padding: 10px;
+  width: 80%;
+  border-radius: 7px;
+  border: none;
+}
+
+.song {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.song img {
+  width: 50px;
+  height: 50px;
+  border-radius: 5px;
+}
+
+.song a {
+  color: #1db954;
+  text-decoration: none;
+}
